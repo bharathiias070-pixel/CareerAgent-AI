@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Analyzer - CareerAgent AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        body {
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #0f172a, #312e81, #581c87);
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 7%;
+            background: rgba(15, 23, 42, 0.85);
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .top-nav h2 {
+            margin: 0;
+            color: #c4b5fd;
+        }
+
+        .top-nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .top-nav a:hover {
+            color: #c4b5fd;
+        }
+
+        .resume-container {
+            max-width: 600px;
+            margin: 55px auto;
+            padding: 40px;
+            width: 85%;
+            background: rgba(255,255,255,0.09);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .resume-container h1 {
+            color: #c4b5fd;
+            font-size: 32px;
+        }
+
+        .resume-container p {
+            color: #d1d5db;
+            line-height: 1.7;
+        }
+
+        .upload-box {
+            margin: 30px 0;
+            padding: 30px 15px;
+            border: 2px dashed #a78bfa;
+            border-radius: 15px;
+        }
+
+        .upload-box input {
+            max-width: 100%;
+            margin-top: 20px;
+            color: white;
+        }
+
+        .resume-container button {
+            padding: 14px 28px;
+            background: linear-gradient(90deg, #6366f1, #9333ea);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .resume-container button:hover {
+            transform: translateY(-4px);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 25px;
+            color: #c4b5fd;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: rgba(15, 23, 42, 0.8);
+            color: #cbd5e1;
+        }
+.alert {
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.alert.error {
+    background: rgba(239, 68, 68, 0.2);
+    color: #fca5a5;
+    border: 1px solid #ef4444;
+}
+        @media(max-width: 600px) {
+            .resume-container {
+                margin: 35px auto;
+                padding: 25px;
+            }
+
+            .resume-container h1 {
+                font-size: 25px;
+            }
+
+            .top-nav {
+                justify-content: center;
+            }
+
+            .top-nav a {
+                margin: 0 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="top-nav">
+        <h2>CareerAgent AI</h2>
+        <div>
+            <a href="/">Home</a>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/logout">Logout</a>
+        </div>
+    </nav>
+
+    <div class="resume-container">
+
+        <h1>Resume Analyzer</h1>
+{% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+        {% for category, message in messages %}
+            <div class="alert {{ category }}">{{ message }}</div>
+        {% endfor %}
+    {% endif %}
+{% endwith %}
+        <p>
+            Upload your resume PDF and let CareerAgent AI
+            extract and analyze your resume content.
+        </p>
+
+        <form action="/resume-analyzer" method="POST"
+              enctype="multipart/form-data">
+
+            <div class="upload-box">
+                <h3>Upload Your Resume</h3>
+                <p>Select your resume in PDF format</p>
+
+                <input type="file" name="resume"
+                       accept=".pdf" required>
+            </div>
+
+            <button type="submit">Analyze Resume</button>
+
+        </form>
+
+        <a href="/dashboard" class="back-link">
+            ← Back to Dashboard
+        </a>
+
+    </div>
+
+    <footer>
+        <p>© 2026 CareerAgent AI. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

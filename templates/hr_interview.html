@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Interview | CareerAgent AI</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #080b27, #171044, #30105b);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 7%;
+            background: rgba(8,8,35,.85);
+            border-bottom: 1px solid rgba(255,255,255,.12);
+        }
+
+        .logo {
+            color: #c4a5ff;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover { color: #c4a5ff; }
+
+        .container {
+            max-width: 1100px;
+            margin: 55px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 { font-size: 36px; }
+
+        .subtitle {
+            color: #c7c2e3;
+            line-height: 1.7;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            padding: 28px 22px;
+            text-align: left;
+            background: rgba(255,255,255,.08);
+            border: 1px solid rgba(255,255,255,.15);
+            border-radius: 16px;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            background: rgba(126,87,194,.2);
+            box-shadow: 0 12px 28px rgba(0,0,0,.3);
+        }
+
+        .emoji {
+            font-size: 40px;
+            text-align: center;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 21px;
+        }
+
+        .card p {
+            color: #d0cbe7;
+            line-height: 1.6;
+            min-height: 65px;
+        }
+
+        .questions {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(0,0,0,.2);
+            border-radius: 10px;
+        }
+
+        .questions h3 {
+            color: #c4a5ff;
+            font-size: 15px;
+        }
+
+        .questions ul {
+            padding-left: 20px;
+            color: #e1dcf4;
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 12px 24px;
+            border: 1px solid #a78bfa;
+            border-radius: 9px;
+            color: white;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 55px;
+            background: rgba(5,5,25,.6);
+            color: #bcb5d8;
+        }
+
+        @media(max-width: 600px) {
+            nav { flex-direction: column; gap: 15px; }
+            nav a { margin: 5px; }
+            h1 { font-size: 28px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">CareerAgent AI</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/interview">Interview</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h1>Technical Interview Preparation</h1>
+
+    <p class="subtitle">
+        Strengthen your technical knowledge with important placement interview questions.
+        Practice regularly and improve your problem-solving skills.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">🐍</div>
+            <h2>Python</h2>
+            <p>Learn Python basics, programming concepts and commonly asked interview questions.</p>
+            <div class="questions">
+                <h3>Sample Questions</h3>
+                <ul>
+                    <li>What is Python?</li>
+                    <li>What are Python data types?</li>
+                    <li>What is a function?</li>
+                    <li>What is OOP?</li>
+                    <li>Difference between list and tuple?</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="emoji">☕</div>
+            <h2>Java</h2>
+            <p>Prepare core Java concepts, object-oriented programming and basic coding questions.</p>
+            <div class="questions">
+                <h3>Sample Questions</h3>
+                <ul>
+                    <li>What is Java?</li>
+                    <li>What is JVM?</li>
+                    <li>What is inheritance?</li>
+                    <li>What is polymorphism?</li>
+                    <li>Difference between JDK and JRE?</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🗄️</div>
+            <h2>Database & SQL</h2>
+            <p>Understand database concepts, SQL queries and relational database management.</p>
+            <div class="questions">
+                <h3>Sample Questions</h3>
+                <ul>
+                    <li>What is DBMS?</li>
+                    <li>What is SQL?</li>
+                    <li>What is a primary key?</li>
+                    <li>What is a foreign key?</li>
+                    <li>Difference between DELETE and DROP?</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🌐</div>
+            <h2>Web Development</h2>
+            <p>Practice HTML, CSS, JavaScript and basic web development concepts.</p>
+            <div class="questions">
+                <h3>Sample Questions</h3>
+                <ul>
+                    <li>What is HTML?</li>
+                    <li>What is CSS?</li>
+                    <li>What is JavaScript?</li>
+                    <li>What is responsive design?</li>
+                    <li>Difference between HTML and CSS?</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <a href="/interview" class="back-btn">← Back to Interview Preparation</a>
+
+</div>
+
+<footer>
+    © 2026 CareerAgent AI | Technical Interview Preparation
+</footer>
+
+</body>
+</html>

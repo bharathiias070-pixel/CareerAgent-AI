@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Roadmap | CareerAgent AI</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #080b27, #171044, #30105b);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 7%;
+            background: rgba(8,8,35,.85);
+            border-bottom: 1px solid rgba(255,255,255,.12);
+        }
+
+        .logo {
+            color: #c4a5ff;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover { color: #c4a5ff; }
+
+        .container {
+            max-width: 1100px;
+            margin: 55px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 { font-size: 36px; }
+
+        .subtitle {
+            color: #c7c2e3;
+            line-height: 1.7;
+            margin-bottom: 40px;
+        }
+
+        .roadmap {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 22px;
+        }
+
+        .step {
+            position: relative;
+            padding: 28px;
+            text-align: left;
+            background: rgba(255,255,255,.08);
+            border: 1px solid rgba(255,255,255,.15);
+            border-radius: 16px;
+            transition: .3s;
+        }
+
+        .step:hover {
+            transform: translateY(-7px);
+            background: rgba(126,87,194,.2);
+            box-shadow: 0 12px 28px rgba(0,0,0,.3);
+        }
+
+        .number {
+            display: inline-flex;
+            width: 38px;
+            height: 38px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: linear-gradient(90deg, #7654d8, #a34ee8);
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .step h2 {
+            font-size: 21px;
+            color: #d8c4ff;
+        }
+
+        .step p {
+            color: #d0cbe7;
+            line-height: 1.7;
+        }
+
+        .step ul {
+            padding-left: 20px;
+            color: #e1dcf4;
+            line-height: 1.9;
+        }
+
+        .tip {
+            margin-top: 35px;
+            padding: 25px;
+            text-align: left;
+            background: rgba(126,87,194,.15);
+            border: 1px solid rgba(255,255,255,.15);
+            border-radius: 15px;
+        }
+
+        .tip h2 { color: #c4a5ff; }
+
+        .tip p {
+            color: #e1dcf4;
+            line-height: 1.7;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 12px 24px;
+            border: 1px solid #a78bfa;
+            border-radius: 9px;
+            color: white;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 55px;
+            background: rgba(5,5,25,.6);
+            color: #bcb5d8;
+        }
+
+        @media(max-width: 600px) {
+            nav { flex-direction: column; gap: 15px; }
+            nav a { margin: 5px; }
+            h1 { font-size: 28px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">CareerAgent AI</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/progress">Progress</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h1>My Learning Roadmap</h1>
+
+    <p class="subtitle">
+        Follow this step-by-step learning path to strengthen your technical skills
+        and prepare for your software development career.
+    </p>
+
+    <div class="roadmap">
+
+        <div class="step">
+            <div class="number">01</div>
+            <h2>Programming Fundamentals</h2>
+            <p>Build a strong foundation in programming.</p>
+            <ul>
+                <li>Learn Python or Java basics</li>
+                <li>Variables and data types</li>
+                <li>Loops and conditions</li>
+                <li>Functions and arrays</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <div class="number">02</div>
+            <h2>HTML and CSS</h2>
+            <p>Learn how to design attractive web pages.</p>
+            <ul>
+                <li>HTML structure</li>
+                <li>CSS styling</li>
+                <li>Forms and layouts</li>
+                <li>Responsive design</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <div class="number">03</div>
+            <h2>JavaScript</h2>
+            <p>Make your websites interactive and dynamic.</p>
+            <ul>
+                <li>JavaScript basics</li>
+                <li>Functions and events</li>
+                <li>DOM manipulation</li>
+                <li>Form validation</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <div class="number">04</div>
+            <h2>Backend Development</h2>
+            <p>Understand how websites work behind the scenes.</p>
+            <ul>
+                <li>Python and Flask</li>
+                <li>Routing and APIs</li>
+                <li>Server-side programming</li>
+                <li>Authentication</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <div class="number">05</div>
+            <h2>Database and SQL</h2>
+            <p>Learn to store and manage application data.</p>
+            <ul>
+                <li>Database fundamentals</li>
+                <li>SQL queries</li>
+                <li>CRUD operations</li>
+                <li>Database connectivity</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <div class="number">06</div>
+            <h2>Project Development</h2>
+            <p>Apply your knowledge through real-world projects.</p>
+            <ul>
+                <li>Build full-stack projects</li>
+                <li>Use Git and GitHub</li>
+                <li>Test your applications</li>
+                <li>Prepare your portfolio</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="tip">
+        <h2>💡 Learning Tip</h2>
+        <p>
+            Practice coding regularly. Complete one topic at a time,
+            build small projects and track your learning progress.
+            Consistency is the key to becoming a skilled developer.
+        </p>
+    </div>
+
+    <a href="/dashboard" class="back-btn">← Back to Dashboard</a>
+
+</div>
+
+<footer>
+    © 2026 CareerAgent AI | Your Journey Starts Here
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerAgent AI | Your Career Partner</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e1b4b, #581c87);
+            color: white;
+        }
+
+        .home-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+        }
+
+        .home-logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #c4b5fd;
+        }
+
+        .home-nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .home-hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .home-hero h1 {
+            font-size: 52px;
+            max-width: 850px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .home-hero h1 span {
+            color: #c4b5fd;
+        }
+
+        .home-hero p {
+            max-width: 650px;
+            color: #d1d5db;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 35px;
+        }
+
+        .home-buttons a {
+            display: inline-block;
+            padding: 15px 28px;
+            margin: 8px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .home-primary {
+            background: linear-gradient(90deg, #6366f1, #9333ea);
+            color: white;
+        }
+
+        .home-secondary {
+            border: 1px solid #a78bfa;
+            color: white;
+        }
+
+        .home-buttons a:hover {
+            transform: translateY(-4px);
+        }
+
+        .home-footer {
+            text-align: center;
+            padding: 20px;
+            color: #cbd5e1;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .home-hero h1 {
+                font-size: 34px;
+            }
+
+            .home-hero p {
+                font-size: 16px;
+            }
+
+            .home-nav {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="home-nav">
+        <div class="home-logo">CareerAgent AI</div>
+
+        <nav>
+            <a href="/login">Login</a>
+            <a href="/register">Register</a>
+        </nav>
+    </header>
+
+    <main class="home-hero">
+
+        <h1>
+            Build Your Future with
+            <span>CareerAgent AI</span>
+        </h1>
+
+        <p>
+            Your personal AI-powered career and placement assistant.
+            Discover career opportunities, identify skill gaps,
+            analyze your resume and prepare for interviews.
+        </p>
+
+        <div class="home-buttons">
+            <a href="/register" class="home-primary">Get Started</a>
+            <a href="/login" class="home-secondary">Login</a>
+        </div>
+
+    </main>
+
+    <footer class="home-footer">
+        © 2026 CareerAgent AI. All Rights Reserved.
+    </footer>
+
+</body>
+</html>

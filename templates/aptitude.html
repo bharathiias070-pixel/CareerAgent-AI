@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aptitude Practice | CareerAgent AI</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #080b27, #171044, #30105b);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 7%;
+            background: rgba(8,8,35,.85);
+            border-bottom: 1px solid rgba(255,255,255,.12);
+        }
+
+        .logo {
+            color: #c4a5ff;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover { color: #c4a5ff; }
+
+        .container {
+            max-width: 1100px;
+            margin: 55px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 { font-size: 36px; }
+
+        .subtitle {
+            color: #c7c2e3;
+            line-height: 1.7;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            padding: 30px 24px;
+            text-align: left;
+            background: rgba(255,255,255,.08);
+            border: 1px solid rgba(255,255,255,.15);
+            border-radius: 17px;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            background: rgba(126,87,194,.2);
+            box-shadow: 0 12px 28px rgba(0,0,0,.3);
+        }
+
+        .emoji {
+            text-align: center;
+            font-size: 43px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 21px;
+        }
+
+        .card p {
+            color: #d0cbe7;
+            line-height: 1.6;
+        }
+
+        .topics {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(0,0,0,.2);
+            border-radius: 10px;
+        }
+
+        .topics h3 {
+            color: #c4a5ff;
+            font-size: 15px;
+        }
+
+        .topics ul {
+            padding-left: 20px;
+            color: #e1dcf4;
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        .tips {
+            margin-top: 35px;
+            padding: 25px;
+            background: rgba(126,87,194,.15);
+            border: 1px solid rgba(255,255,255,.15);
+            border-radius: 15px;
+            text-align: left;
+        }
+
+        .tips h2 {
+            color: #c4a5ff;
+        }
+
+        .tips li {
+            color: #e1dcf4;
+            line-height: 2;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 12px 24px;
+            border: 1px solid #a78bfa;
+            border-radius: 9px;
+            color: white;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 55px;
+            background: rgba(5,5,25,.6);
+            color: #bcb5d8;
+        }
+
+        @media(max-width: 600px) {
+            nav { flex-direction: column; gap: 15px; }
+            nav a { margin: 5px; }
+            h1 { font-size: 28px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">CareerAgent AI</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/interview">Interview</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h1>Aptitude Practice</h1>
+
+    <p class="subtitle">
+        Improve your problem-solving ability and prepare for IT company placement tests.
+        Practice the important aptitude topics below.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">🔢</div>
+            <h2>Quantitative Aptitude</h2>
+            <p>Develop your mathematical and numerical problem-solving skills.</p>
+            <div class="topics">
+                <h3>Important Topics</h3>
+                <ul>
+                    <li>Number System</li>
+                    <li>Percentage</li>
+                    <li>Profit and Loss</li>
+                    <li>Time and Work</li>
+                    <li>Simple Interest</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧩</div>
+            <h2>Logical Reasoning</h2>
+            <p>Improve your logical thinking and analytical reasoning ability.</p>
+            <div class="topics">
+                <h3>Important Topics</h3>
+                <ul>
+                    <li>Number Series</li>
+                    <li>Blood Relations</li>
+                    <li>Directions</li>
+                    <li>Coding and Decoding</li>
+                    <li>Puzzles</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="emoji">📖</div>
+            <h2>Verbal Ability</h2>
+            <p>Improve your English grammar, vocabulary and communication skills.</p>
+            <div class="topics">
+                <h3>Important Topics</h3>
+                <ul>
+                    <li>Grammar</li>
+                    <li>Synonyms and Antonyms</li>
+                    <li>Reading Comprehension</li>
+                    <li>Sentence Correction</li>
+                    <li>Vocabulary</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="tips">
+        <h2>💡 Placement Preparation Tips</h2>
+        <ul>
+            <li>Practice aptitude questions every day.</li>
+            <li>Learn shortcuts for mathematical problems.</li>
+            <li>Improve your English vocabulary.</li>
+            <li>Manage your time while solving questions.</li>
+            <li>Revise important concepts regularly.</li>
+        </ul>
+    </div>
+
+    <a href="/interview" class="back-btn">← Back to Interview Preparation</a>
+
+</div>
+
+<footer>
+    © 2026 CareerAgent AI | Aptitude Practice
+</footer>
+
+</body>
+</html>

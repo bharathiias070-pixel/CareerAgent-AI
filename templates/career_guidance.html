@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guidance - CareerAgent AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f172a, #312e81, #581c87);
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 7%;
+            background: rgba(15, 23, 42, 0.85);
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .top-nav h2 {
+            margin: 0;
+            color: #c4b5fd;
+        }
+
+        .top-nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .top-nav a:hover {
+            color: #c4b5fd;
+        }
+
+        .career-container {
+            max-width: 600px;
+            width: 85%;
+            margin: 55px auto;
+            padding: 40px;
+            background: rgba(255,255,255,0.09);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+            box-sizing: border-box;
+        }
+
+        .career-container h1 {
+            text-align: center;
+            color: #c4b5fd;
+            margin-bottom: 10px;
+        }
+
+        .career-container p {
+            text-align: center;
+            color: #d1d5db;
+            margin-bottom: 30px;
+        }
+
+        .career-container label {
+            display: block;
+            margin-bottom: 8px;
+            color: #e2e8f0;
+        }
+
+        .career-container input,
+        .career-container select {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 22px;
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 10px;
+            background: #1e1b4b;
+            color: white;
+            box-sizing: border-box;
+            outline: none;
+        }
+
+        .career-container input:focus,
+        .career-container select:focus {
+            border-color: #a78bfa;
+        }
+
+        .career-container button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #6366f1, #9333ea);
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .career-container button:hover {
+            transform: translateY(-3px);
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 25px;
+            color: #c4b5fd;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: rgba(15, 23, 42, 0.8);
+            color: #cbd5e1;
+        }
+
+        @media(max-width: 600px) {
+            .career-container {
+                margin: 35px auto;
+                padding: 25px;
+            }
+
+            .top-nav {
+                justify-content: center;
+            }
+
+            .top-nav a {
+                margin: 0 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="top-nav">
+        <h2>CareerAgent AI</h2>
+        <div>
+            <a href="/">Home</a>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/logout">Logout</a>
+        </div>
+    </nav>
+
+    <div class="career-container">
+
+        <h1>Career Guidance</h1>
+        <p>Discover the right career path for your future.</p>
+
+        <form action="/career-guidance" method="POST">
+
+            <label>Education</label>
+            <input type="text" name="education"
+                   placeholder="Example: BE CSE" required>
+
+            <label>Interested Domain</label>
+            <select name="domain" required>
+                <option value="">Select Your Domain</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Artificial Intelligence">Artificial Intelligence</option>
+                <option value="Data Science">Data Science</option>
+                <option value="Cyber Security">Cyber Security</option>
+                <option value="Cloud Computing">Cloud Computing</option>
+            </select>
+
+            <label>Your Current Skills</label>
+            <input type="text" name="skills"
+                   placeholder="Example: Python, HTML, Java" required>
+
+            <button type="submit">Get Career Recommendations</button>
+
+        </form>
+
+        <a href="/dashboard" class="back-link">← Back to Dashboard</a>
+
+    </div>
+
+    <footer>
+        <p>© 2026 CareerAgent AI. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
