@@ -2,10 +2,13 @@
 
 ### An Autonomous Agentic AI System for Personalized Career and Placement Preparation
 
-## About the Project
+🌐 **Live Demo:** https://careeragent-ai-dt0o.onrender.com
+git add README.md## About the Project
+
 CareerAgent AI is a web-based career guidance and placement preparation platform designed to help students identify their skills, analyze skill gaps, prepare for interviews, and track their learning progress.
 
 ## Features
+
 - User Registration and Login
 - Personalized Career Guidance
 - Skill Gap Analysis
@@ -18,6 +21,7 @@ CareerAgent AI is a web-based career guidance and placement preparation platform
 - Dashboard with Learning Statistics
 
 ## Technologies Used
+
 - **Frontend:** HTML, CSS, JavaScript
 - **Backend:** Python, Flask
 - **Database:** SQLite
@@ -25,6 +29,7 @@ CareerAgent AI is a web-based career guidance and placement preparation platform
 - **Development Tool:** Visual Studio Code
 
 ## Project Structure
+
 ```text
 CareerAgent-AI/
 ├── templates/
@@ -65,7 +70,9 @@ http://127.0.0.1:5000
 ```
 
 ## Project Objective
+
 To provide students with a centralized platform for personalized career guidance, skill development, resume analysis, interview preparation, and placement readiness.
 
 ## Developed By
+
 B.E. Computer Science and Engineering
